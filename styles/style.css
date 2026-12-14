@@ -2,7 +2,7 @@
 
 .page {
 	/* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
-	background:  var(--page-bg-img) no-repeat;
+	background:  var(--page-bg-img);
 	background-position: center;
 	background-size: auto 100vh;
 	background-color: #000028;
@@ -157,7 +157,7 @@
 }
 
 .gallery__image {
-	max-width: 100%;
+	width: 100%;
 	object-fit: contain;
 }
 
@@ -176,9 +176,119 @@
 	padding: 10px;
 }
 
-@media (min-width: 720px) {
+@media (min-width: 768px) {
+
+	.section__title, .section__subtitle, .article__title, .article__text {
+		padding: 0;
+		margin: 0;
+	}
+	
+	.header {
+		padding: 20px;
+		padding-left: 0;
+	}
+
+	.header__title, .footer__title {
+		font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+	}
+
+	.header__text {
+		width: calc(50% - 10px);
+		justify-self: right;
+	}
+
+	.header::after {
+		margin-left: 20px;
+	}
+
+	.main {
+		padding: 0 20px 40px;
+	}
+
+	.main__section {
+		padding: 60px 0 20px;
+		display: grid;
+		grid-template-columns: repeat(3, 1fr); 
+		grid-column-gap: 20px;
+	}
+
+	.section__title {
+		width: 100%;
+		margin-bottom: 20px;
+		grid-row: 1 / -7;
+	}
+
+	.section__subtitle {
+		margin-bottom: 20px;
+	}
+
+	.section__subtitle, .main__article {
+		grid-column: span 2;
+	}
+
+	.section-sturdy, .section-gallery {
+		display: block;
+	}
+
+	.section-sturdy > .section__title {
+		width: calc(100%/3);
+	}
+
+	.article__text {
+		margin: 10px 0 20px;
+	}
+
+	.gallery {
+		gap: 20px;
+		grid-template-columns: repeat(3, 1fr);
+		grid-template-columns: repeat(3, auto);
+	}
+
+	.gallery__image {
+		object-fit: cover;
+	}
+
+	.gallery__image:nth-child(1) {
+		grid-column: span 2;
+		height: 100%
+	}
+	.gallery__image:nth-child(2) {
+		grid-row: span 2;
+		height: 100%
+	}
+	.gallery__image:nth-child(3) {
+		height: 100%;
+		grid-row: span 2;
+	}
+	.gallery__image:nth-child(5) {
+		grid-column: span 2;
+		height: 100%;
+	}
 
 }
 
 @media (min-width: 1024px) {
+
+	.section-sturdy {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+	}
+
+	.section-sturdy > .section__title {
+		grid-column: span 3;
+	}
+
+	.section-sturdy > .main__article {
+		grid-column: span 1;
+	}
+
+	.header__theme-menu-list {
+		display: flex;
+	}
+
+	.header__theme-menu {
+		align-self: start;
+		justify-self: center;
+	}
+
 }
