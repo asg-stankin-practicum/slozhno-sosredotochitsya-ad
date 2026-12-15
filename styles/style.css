@@ -5,7 +5,7 @@
 	background:  var(--page-bg-img);
 	background-position: center;
 	background-size: auto 100vh;
-	background-color: #000028;
+	background-color: var(--page-bg-color);
 	background-attachment: fixed;
 	font-family: 'IBM Plex mono';
 	font-size: 18px;
@@ -80,11 +80,15 @@
 
 .header__text {
 	width: 100%;
+	position:relative;
+	top: -13px;
 }
 
 .header__theme-menu {
 	justify-self: end;
 	align-self: center;
+	position: relative;
+	top: 13px;
 }
 
 .header__theme-menu-list {
@@ -114,6 +118,14 @@
 .main {
 	background-color: var(--page-bg-color);
 	padding: 0 10px 40px;
+}
+
+.main__section {
+	margin-top: 10px;
+}
+
+.main__section:first-child {
+	margin-top: 0;
 }
 
 .section__title {
@@ -231,7 +243,7 @@
 	}
 
 	.section-sturdy > .section__title {
-		width: calc(100%/3);
+		width: calc((100% - 40px)/3);
 	}
 
 	.article__text {
@@ -241,7 +253,7 @@
 	.gallery {
 		gap: 20px;
 		grid-template-columns: repeat(3, 1fr);
-		grid-template-columns: repeat(3, auto);
+		grid-template-rows: repeat(3, auto);
 	}
 
 	.gallery__image {
