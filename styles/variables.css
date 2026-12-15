@@ -4,7 +4,7 @@
 */
 
 :root {
-	--page-bg-img: url("../images/cover-image.png");
+	--page-bg-img: url("../images/cover-image-dark.png");
 	--page-bg-color: #000028;
 	--accent-color: #FF0070;
 	--accent-color-opacity: rgba(219, 0, 255, .4);
