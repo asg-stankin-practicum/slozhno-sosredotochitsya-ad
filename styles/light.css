@@ -12,7 +12,7 @@
     --page-bg-img: url("../images/cover-image-light.png");
     --page-bg-color: #FFF1F7;
     --accent-color: #FF8DCB;
-    --accent-color-opacity: rgba(219, 0, 255, .4);
+    --accent-color-opacity: rgba(53, 52, 48, 0.4);
     --big-title-color: #FFC2E6;
     --title-color: #353430;
     --text-color: #000E2E;
@@ -29,3 +29,24 @@
 .theme-light .section__title {
     color: var(--title-color);
 }
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --page-bg-img: url("../images/cover-image-light.png");
+        --page-bg-color: #FFF1F7;
+        --accent-color: #FF8DCB;
+        --accent-color-opacity: rgba(53, 52, 48, 0.4);
+        --big-title-color: #FFC2E6;
+        --title-color: #353430;
+        --text-color: #000E2E;
+    }
+
+    .header__rec-decor {
+        display: none;
+    }
+
+    .section__title {
+        color: var(--title-color);
+    }
+
+} 
